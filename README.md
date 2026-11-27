@@ -1,8 +1,6 @@
 # TransitOps 🚚
 
-A production-ready fleet management system for tracking vehicles, drivers, trips, maintenance, fuel, and operational costs — with role-based access, live dashboards, and automated business-rule enforcement.
-
-Built solo, architecture-first: every feature was scoped in a spec document before a line of code was written, and every state-changing operation is wrapped in a database transaction so concurrent actions (like two dispatch requests hitting at once) can't corrupt fleet state.
+A fleet management system for tracking vehicles, drivers, trips, maintenance, fuel, and operational costs — with role-based access, live dashboards, and transactional business-rule enforcement.
 
 ---
 
